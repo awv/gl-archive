@@ -2176,5 +2176,23 @@
       "filename": "2026_2027_m2_women.htm",
       "cached": true
     }
+  },
+  {
+    "season": "2026/2027",
+    "season_key": "2026_2027",
+    "match": 3,
+    "date": "5 December 2026",
+    "venue": "Blaise Castle, Bristol",
+    "hub_url": "https://www.gwent-league.org.uk/2026/res263.htm",
+    "men": {
+      "source_url": "https://www.gwent-league.org.uk/2026/sm263i.htm",
+      "filename": "2026_2027_m3_men.htm",
+      "cached": true
+    },
+    "women": {
+      "source_url": "https://www.gwent-league.org.uk/2026/sl263i.htm",
+      "filename": "2026_2027_m3_women.htm",
+      "cached": true
+    }
   }
 ]

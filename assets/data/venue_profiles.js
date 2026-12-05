@@ -4,8 +4,8 @@ window.VENUE_PROFILES = [
     "region": "Bristol / West of England",
     "terrain": "Historic estate parkland, steep wooded inclines, heavy winter mud, and open meadow stretches.",
     "tagline": "The historic cornerstone of the English fixture calendar.",
-    "fixture_count": 21,
-    "total_finishes": 10750,
+    "fixture_count": 22,
+    "total_finishes": 11346,
     "men_course_record": {
       "athlete": "Kurt Taylor",
       "club": "Bristol and West Athletic Club",
@@ -88,6 +88,16 @@ window.VENUE_PROFILES = [
         "pos": 6
       },
       {
+        "athlete": "Adam Gibson",
+        "club": "Wells City Harriers",
+        "time": "27:06",
+        "sec": 1626,
+        "season": "2026/2027",
+        "season_key": "2026_2027",
+        "match": 3,
+        "pos": 1
+      },
+      {
         "athlete": "Luca Cortellese",
         "club": "Swansea Harriers Athletic Club",
         "time": "27:07",
@@ -98,6 +108,16 @@ window.VENUE_PROFILES = [
         "pos": 7
       },
       {
+        "athlete": "Greg Hayward",
+        "club": "Westbury Harriers",
+        "time": "27:14",
+        "sec": 1634,
+        "season": "2026/2027",
+        "season_key": "2026_2027",
+        "match": 3,
+        "pos": 2
+      },
+      {
         "athlete": "Liam Stone",
         "club": "University of Swansea",
         "time": "27:15",
@@ -106,26 +126,6 @@ window.VENUE_PROFILES = [
         "season_key": "2022_2023",
         "match": 2,
         "pos": 8
-      },
-      {
-        "athlete": "Ciaran Lewis",
-        "club": "Les Croupiers Running Club",
-        "time": "27:20",
-        "sec": 1640,
-        "season": "2024/2025",
-        "season_key": "2024_2025",
-        "match": 3,
-        "pos": 1
-      },
-      {
-        "athlete": "Felix McGrath",
-        "club": "Bristol and West Athletic Club",
-        "time": "27:29",
-        "sec": 1649,
-        "season": "2024/2025",
-        "season_key": "2024_2025",
-        "match": 3,
-        "pos": 2
       }
     ],
     "women_top10": [
@@ -244,11 +244,11 @@ window.VENUE_PROFILES = [
         "wins": 2
       },
       {
-        "athlete": "Alex Stewart",
+        "athlete": "Adam Gibson",
         "wins": 1
       },
       {
-        "athlete": "Ciaran Lewis",
+        "athlete": "Alex Stewart",
         "wins": 1
       }
     ],
@@ -266,15 +266,34 @@ window.VENUE_PROFILES = [
         "wins": 2
       },
       {
-        "athlete": "Rosie Hamilton-James",
+        "athlete": "Chelsea Baker",
         "wins": 1
       },
       {
-        "athlete": "Gemma Tutton",
+        "athlete": "Rosie Hamilton-James",
         "wins": 1
       }
     ],
     "fixtures": [
+      {
+        "season": "2026/2027",
+        "season_key": "2026_2027",
+        "match": 3,
+        "date": "5 December 2026",
+        "starters": 596,
+        "men_starters": 332,
+        "women_starters": 264,
+        "men_winner": {
+          "athlete": "Adam Gibson",
+          "club": "Wells City Harriers",
+          "time": "27:06"
+        },
+        "women_winner": {
+          "athlete": "Chelsea Baker",
+          "club": "Bristol and West Athletic Club",
+          "time": "23:58"
+        }
+      },
       {
         "season": "2025/2026",
         "season_key": "2025_2026",

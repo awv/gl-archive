@@ -286,7 +286,8 @@
       "2018/2019",
       "2019/2020",
       "2021/2022",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -298,9 +299,9 @@
       "V55",
       "V60"
     ],
-    "finishes": 38,
+    "finishes": 39,
     "first_year": 2000,
-    "last_year": 2025
+    "last_year": 2026
   },
   "ifan lloyd": {
     "canonical_name": "Ifan Lloyd",
@@ -921,7 +922,7 @@
       "V35",
       "V45"
     ],
-    "finishes": 56,
+    "finishes": 57,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -2065,7 +2066,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 120,
+    "finishes": 121,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -2427,7 +2428,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 31,
+    "finishes": 32,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -3343,7 +3344,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 87,
+    "finishes": 88,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -4255,7 +4256,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 146,
+    "finishes": 147,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -7522,7 +7523,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 120,
+    "finishes": 121,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -9518,7 +9519,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 97,
+    "finishes": 98,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -10346,7 +10347,7 @@
       "V60",
       "V65"
     ],
-    "finishes": 104,
+    "finishes": 105,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -11794,7 +11795,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 55,
+    "finishes": 56,
     "first_year": 2000,
     "last_year": 2026
   },
@@ -19351,7 +19352,8 @@
       "2022/2023",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -19359,9 +19361,9 @@
       "V35",
       "V40"
     ],
-    "finishes": 29,
+    "finishes": 30,
     "first_year": 2000,
-    "last_year": 2025
+    "last_year": 2026
   },
   "e. bateman": {
     "canonical_name": "E. Bateman",
@@ -21353,7 +21355,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 92,
+    "finishes": 93,
     "first_year": 2001,
     "last_year": 2026
   },
@@ -22046,7 +22048,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 30,
+    "finishes": 31,
     "first_year": 2001,
     "last_year": 2026
   },
@@ -22265,7 +22267,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 43,
+    "finishes": 44,
     "first_year": 2001,
     "last_year": 2026
   },
@@ -24960,7 +24962,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 50,
+    "finishes": 51,
     "first_year": 2001,
     "last_year": 2026
   },
@@ -25075,7 +25077,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 23,
+    "finishes": 24,
     "first_year": 2001,
     "last_year": 2026
   },
@@ -29421,7 +29423,8 @@
       "2008/2009",
       "2016/2017",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -29429,9 +29432,9 @@
       "V35",
       "V50"
     ],
-    "finishes": 19,
+    "finishes": 20,
     "first_year": 2002,
-    "last_year": 2025
+    "last_year": 2026
   },
   "k. bradbury": {
     "canonical_name": "K. Bradbury",
@@ -31016,7 +31019,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 32,
+    "finishes": 33,
     "first_year": 2002,
     "last_year": 2026
   },
@@ -31618,7 +31621,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 32,
+    "finishes": 33,
     "first_year": 2002,
     "last_year": 2026
   },
@@ -34263,7 +34266,7 @@
       "V35",
       "V45"
     ],
-    "finishes": 54,
+    "finishes": 55,
     "first_year": 2003,
     "last_year": 2026
   },
@@ -35467,7 +35470,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2003,
     "last_year": 2026
   },
@@ -35705,7 +35708,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 58,
+    "finishes": 59,
     "first_year": 2003,
     "last_year": 2026
   },
@@ -40042,7 +40045,7 @@
       "V40",
       "V50"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2003,
     "last_year": 2026
   },
@@ -40179,7 +40182,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 31,
+    "finishes": 32,
     "first_year": 2003,
     "last_year": 2026
   },
@@ -41364,7 +41367,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 47,
+    "finishes": 48,
     "first_year": 2004,
     "last_year": 2026
   },
@@ -42921,7 +42924,8 @@
       "2019/2020",
       "2021/2022",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -42932,9 +42936,9 @@
       "V65",
       "V70"
     ],
-    "finishes": 23,
+    "finishes": 24,
     "first_year": 2004,
-    "last_year": 2025
+    "last_year": 2026
   },
   "m. powell": {
     "canonical_name": "M. Powell",
@@ -45256,7 +45260,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 52,
+    "finishes": 53,
     "first_year": 2004,
     "last_year": 2026
   },
@@ -46092,7 +46096,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 54,
+    "finishes": 55,
     "first_year": 2004,
     "last_year": 2026
   },
@@ -47162,7 +47166,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 42,
+    "finishes": 43,
     "first_year": 2005,
     "last_year": 2026
   },
@@ -47598,7 +47602,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 24,
+    "finishes": 25,
     "first_year": 2005,
     "last_year": 2026
   },
@@ -48806,7 +48810,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 53,
+    "finishes": 54,
     "first_year": 2005,
     "last_year": 2026
   },
@@ -50001,7 +50005,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 29,
+    "finishes": 30,
     "first_year": 2005,
     "last_year": 2026
   },
@@ -50303,7 +50307,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 58,
+    "finishes": 59,
     "first_year": 2005,
     "last_year": 2026
   },
@@ -51682,7 +51686,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 39,
+    "finishes": 40,
     "first_year": 2005,
     "last_year": 2026
   },
@@ -52134,7 +52138,7 @@
       "U23",
       "V40"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2006,
     "last_year": 2026
   },
@@ -54032,7 +54036,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 62,
+    "finishes": 63,
     "first_year": 2006,
     "last_year": 2026
   },
@@ -55608,18 +55612,20 @@
       "2021/2022",
       "2022/2023",
       "2023/2024",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V40",
       "V45",
       "V50",
-      "V55"
+      "V55",
+      "V60"
     ],
-    "finishes": 21,
+    "finishes": 22,
     "first_year": 2006,
-    "last_year": 2025
+    "last_year": 2026
   },
   "j. totterdell": {
     "canonical_name": "J. Totterdell",
@@ -57502,7 +57508,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 30,
+    "finishes": 31,
     "first_year": 2007,
     "last_year": 2026
   },
@@ -58345,7 +58351,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 43,
+    "finishes": 44,
     "first_year": 2007,
     "last_year": 2026
   },
@@ -61016,7 +61022,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 81,
+    "finishes": 82,
     "first_year": 2007,
     "last_year": 2026
   },
@@ -62047,7 +62053,7 @@
       "V40",
       "V50"
     ],
-    "finishes": 22,
+    "finishes": 23,
     "first_year": 2007,
     "last_year": 2026
   },
@@ -62636,17 +62642,19 @@
       "2022/2023",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V45",
       "V55",
-      "V60"
+      "V60",
+      "V65"
     ],
-    "finishes": 40,
+    "finishes": 41,
     "first_year": 2007,
-    "last_year": 2025
+    "last_year": 2026
   },
   "j. philipson": {
     "canonical_name": "J. Philipson",
@@ -63893,7 +63901,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 40,
+    "finishes": 41,
     "first_year": 2008,
     "last_year": 2026
   },
@@ -64291,7 +64299,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 68,
+    "finishes": 69,
     "first_year": 2008,
     "last_year": 2026
   },
@@ -65426,7 +65434,8 @@
       "2021/2022",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -65434,9 +65443,9 @@
       "U23",
       "V35"
     ],
-    "finishes": 51,
+    "finishes": 52,
     "first_year": 2008,
-    "last_year": 2025
+    "last_year": 2026
   },
   "j. pocknell": {
     "canonical_name": "J. Pocknell",
@@ -66391,18 +66400,20 @@
       "2022/2023",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V45",
       "V50",
       "V55",
-      "V65"
+      "V65",
+      "V70"
     ],
-    "finishes": 64,
+    "finishes": 65,
     "first_year": 2008,
-    "last_year": 2025
+    "last_year": 2026
   },
   "n. maguire": {
     "canonical_name": "N. Maguire",
@@ -67530,7 +67541,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 45,
+    "finishes": 46,
     "first_year": 2008,
     "last_year": 2026
   },
@@ -68464,7 +68475,8 @@
       "2022/2023",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
@@ -68472,9 +68484,9 @@
       "V35",
       "V40"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2008,
-    "last_year": 2025
+    "last_year": 2026
   },
   "w. owen": {
     "canonical_name": "W. Owen",
@@ -69978,7 +69990,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 73,
+    "finishes": 74,
     "first_year": 2009,
     "last_year": 2026
   },
@@ -70695,7 +70707,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2009,
     "last_year": 2026
   },
@@ -72236,7 +72248,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 21,
+    "finishes": 22,
     "first_year": 2009,
     "last_year": 2026
   },
@@ -73263,17 +73275,19 @@
       "2018/2019",
       "2019/2020",
       "2021/2022",
-      "2022/2023"
+      "2022/2023",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "Senior",
       "V35",
-      "V40"
+      "V40",
+      "V60"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2009,
-    "last_year": 2022
+    "last_year": 2026
   },
   "james tucker": {
     "canonical_name": "James Tucker",
@@ -74239,7 +74253,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 50,
+    "finishes": 51,
     "first_year": 2010,
     "last_year": 2026
   },
@@ -75508,7 +75522,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 31,
+    "finishes": 32,
     "first_year": 2010,
     "last_year": 2026
   },
@@ -76404,16 +76418,18 @@
       "2017/2018",
       "2018/2019",
       "2019/2020",
-      "2023/2024"
+      "2023/2024",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "Senior",
-      "U23"
+      "U23",
+      "V35"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2010,
-    "last_year": 2023
+    "last_year": 2026
   },
   "a. colwill": {
     "canonical_name": "A. Colwill",
@@ -78722,7 +78738,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 20,
+    "finishes": 21,
     "first_year": 2011,
     "last_year": 2026
   },
@@ -79804,7 +79820,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 45,
+    "finishes": 46,
     "first_year": 2011,
     "last_year": 2026
   },
@@ -79892,7 +79908,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2011,
     "last_year": 2026
   },
@@ -81008,7 +81024,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 45,
+    "finishes": 46,
     "first_year": 2011,
     "last_year": 2026
   },
@@ -81988,7 +82004,8 @@
       "2017/2018",
       "2019/2020",
       "2022/2023",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -81997,9 +82014,9 @@
       "V50",
       "V55"
     ],
-    "finishes": 20,
+    "finishes": 21,
     "first_year": 2011,
-    "last_year": 2025
+    "last_year": 2026
   },
   "s. allen": {
     "canonical_name": "S. Allen",
@@ -82579,7 +82596,8 @@
       "2021/2022",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -82588,9 +82606,9 @@
       "V50",
       "V55"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2011,
-    "last_year": 2025
+    "last_year": 2026
   },
   "r. lowe": {
     "canonical_name": "R. Lowe",
@@ -83049,7 +83067,8 @@
       "2021/2022",
       "2022/2023",
       "2023/2024",
-      "2024/2025"
+      "2024/2025",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
@@ -83057,9 +83076,9 @@
       "V35",
       "V40"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2011,
-    "last_year": 2024
+    "last_year": 2026
   },
   "h. smith": {
     "canonical_name": "H. Smith",
@@ -84179,7 +84198,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 37,
+    "finishes": 38,
     "first_year": 2012,
     "last_year": 2026
   },
@@ -89113,7 +89132,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2012,
     "last_year": 2026
   },
@@ -90041,7 +90060,7 @@
       "Senior",
       "V40"
     ],
-    "finishes": 27,
+    "finishes": 28,
     "first_year": 2012,
     "last_year": 2026
   },
@@ -91317,7 +91336,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 58,
+    "finishes": 59,
     "first_year": 2013,
     "last_year": 2026
   },
@@ -92151,7 +92170,8 @@
       "2019/2020",
       "2021/2022",
       "2022/2023",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -92160,9 +92180,9 @@
       "V50",
       "V55"
     ],
-    "finishes": 30,
+    "finishes": 31,
     "first_year": 2013,
-    "last_year": 2025
+    "last_year": 2026
   },
   "j. percival": {
     "canonical_name": "J. Percival",
@@ -93835,7 +93855,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 36,
+    "finishes": 37,
     "first_year": 2013,
     "last_year": 2026
   },
@@ -94378,7 +94398,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2013,
     "last_year": 2026
   },
@@ -94635,7 +94655,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 46,
+    "finishes": 47,
     "first_year": 2013,
     "last_year": 2026
   },
@@ -95998,16 +96018,17 @@
     "seasons": [
       "2013/2014",
       "2016/2017",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V40",
       "V50"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2013,
-    "last_year": 2025
+    "last_year": 2026
   },
   "d. brigstocke": {
     "canonical_name": "D. Brigstocke",
@@ -97354,7 +97375,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 13,
+    "finishes": 14,
     "first_year": 2013,
     "last_year": 2026
   },
@@ -98542,7 +98563,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2013,
     "last_year": 2026
   },
@@ -99011,9 +99032,10 @@
     "categories": [
       "Senior",
       "V35",
-      "V40"
+      "V40",
+      "V45"
     ],
-    "finishes": 25,
+    "finishes": 26,
     "first_year": 2013,
     "last_year": 2026
   },
@@ -100036,7 +100058,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 28,
+    "finishes": 29,
     "first_year": 2014,
     "last_year": 2026
   },
@@ -100123,7 +100145,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 19,
+    "finishes": 20,
     "first_year": 2014,
     "last_year": 2026
   },
@@ -100850,7 +100872,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 26,
+    "finishes": 27,
     "first_year": 2014,
     "last_year": 2026
   },
@@ -102602,7 +102624,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 28,
+    "finishes": 29,
     "first_year": 2014,
     "last_year": 2026
   },
@@ -107119,7 +107141,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 23,
+    "finishes": 24,
     "first_year": 2014,
     "last_year": 2026
   },
@@ -109562,7 +109584,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -109994,7 +110016,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 40,
+    "finishes": 41,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -110398,7 +110420,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 26,
+    "finishes": 27,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -111560,7 +111582,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 27,
+    "finishes": 29,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -112158,7 +112180,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -113258,7 +113280,7 @@
       "V65",
       "V70"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -115535,7 +115557,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 30,
+    "finishes": 31,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -115587,7 +115609,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 20,
+    "finishes": 21,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -116419,15 +116441,17 @@
       "2021/2022",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "Senior"
+      "Senior",
+      "V35"
     ],
-    "finishes": 39,
+    "finishes": 40,
     "first_year": 2015,
-    "last_year": 2025
+    "last_year": 2026
   },
   "m. ponsford": {
     "canonical_name": "M. Ponsford",
@@ -116673,7 +116697,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 20,
+    "finishes": 21,
     "first_year": 2015,
     "last_year": 2026
   },
@@ -117424,7 +117448,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2016,
     "last_year": 2026
   },
@@ -118077,17 +118101,19 @@
     "seasons": [
       "2016/2017",
       "2019/2020",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V40",
       "V45",
-      "V50"
+      "V50",
+      "V55"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2016,
-    "last_year": 2025
+    "last_year": 2026
   },
   "b. arkell": {
     "canonical_name": "B. Arkell",
@@ -119883,7 +119909,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 24,
+    "finishes": 25,
     "first_year": 2016,
     "last_year": 2026
   },
@@ -119913,7 +119939,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 29,
+    "finishes": 30,
     "first_year": 2016,
     "last_year": 2026
   },
@@ -120703,7 +120729,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2016,
     "last_year": 2026
   },
@@ -121716,7 +121742,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 22,
+    "finishes": 23,
     "first_year": 2016,
     "last_year": 2026
   },
@@ -122722,7 +122748,7 @@
       "V60",
       "V65"
     ],
-    "finishes": 29,
+    "finishes": 30,
     "first_year": 2016,
     "last_year": 2026
   },
@@ -124630,7 +124656,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2016,
     "last_year": 2026
   },
@@ -125103,7 +125129,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2016,
     "last_year": 2026
   },
@@ -127146,7 +127172,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 39,
+    "finishes": 40,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -127215,7 +127241,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -127626,7 +127652,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 28,
+    "finishes": 29,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -128013,7 +128039,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 19,
+    "finishes": 20,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -128453,7 +128479,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -128828,7 +128854,8 @@
       "2021/2022",
       "2022/2023",
       "2023/2024",
-      "2024/2025"
+      "2024/2025",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -128836,9 +128863,9 @@
       "V50",
       "V55"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2017,
-    "last_year": 2024
+    "last_year": 2026
   },
   "darren swift": {
     "canonical_name": "Darren Swift",
@@ -129226,7 +129253,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -129478,7 +129505,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 28,
+    "finishes": 29,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -129546,7 +129573,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 30,
+    "finishes": 31,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -129636,7 +129663,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 22,
+    "finishes": 23,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -130040,7 +130067,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 39,
+    "finishes": 40,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -134543,7 +134570,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -134589,7 +134616,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 13,
+    "finishes": 14,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -135232,7 +135259,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 26,
+    "finishes": 27,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -135374,7 +135401,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2017,
     "last_year": 2026
   },
@@ -135891,7 +135918,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 21,
+    "finishes": 22,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -136201,7 +136228,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -136669,7 +136696,8 @@
       "2021/2022",
       "2022/2023",
       "2023/2024",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
@@ -136677,9 +136705,9 @@
       "V40",
       "V45"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2018,
-    "last_year": 2025
+    "last_year": 2026
   },
   "d. murt": {
     "canonical_name": "D. Murt",
@@ -136811,7 +136839,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 26,
+    "finishes": 27,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -137319,7 +137347,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 64,
+    "finishes": 66,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -138284,7 +138312,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -139401,7 +139429,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -139612,7 +139640,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -141148,7 +141176,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 21,
+    "finishes": 22,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -141426,7 +141454,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -141906,15 +141934,16 @@
       "2022/2023",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "Senior"
     ],
-    "finishes": 20,
+    "finishes": 21,
     "first_year": 2018,
-    "last_year": 2025
+    "last_year": 2026
   },
   "s. loveless": {
     "canonical_name": "S. Loveless",
@@ -142638,7 +142667,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -142666,7 +142695,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 26,
+    "finishes": 27,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -142780,7 +142809,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 20,
+    "finishes": 21,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -142964,7 +142993,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 22,
+    "finishes": 23,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -143602,7 +143631,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -143679,7 +143708,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 26,
+    "finishes": 27,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -144167,7 +144196,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2018,
     "last_year": 2026
   },
@@ -144448,7 +144477,8 @@
       "2022/2023",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
@@ -144456,9 +144486,9 @@
       "V60",
       "V65"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2018,
-    "last_year": 2025
+    "last_year": 2026
   },
   "r. dickson": {
     "canonical_name": "R. Dickson",
@@ -144993,7 +145023,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 23,
+    "finishes": 24,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -145835,7 +145865,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -146257,7 +146287,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -147192,7 +147222,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 22,
+    "finishes": 23,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -148348,7 +148378,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 13,
+    "finishes": 14,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -148953,7 +148983,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -149429,7 +149459,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -149507,16 +149537,17 @@
     "seasons": [
       "2019/2020",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V45",
       "V50"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2019,
-    "last_year": 2025
+    "last_year": 2026
   },
   "d. lancaster": {
     "canonical_name": "D. Lancaster",
@@ -149752,7 +149783,7 @@
       "V60",
       "V65"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -150381,7 +150412,7 @@
       "V60",
       "V65"
     ],
-    "finishes": 13,
+    "finishes": 14,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -150715,7 +150746,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -153143,16 +153174,17 @@
       "2021/2022",
       "2022/2023",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V45",
       "V50"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2019,
-    "last_year": 2025
+    "last_year": 2026
   },
   "l. mclaughlin": {
     "canonical_name": "L. McLaughlin",
@@ -153581,7 +153613,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -154196,7 +154228,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -154345,7 +154377,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2019,
     "last_year": 2026
   },
@@ -154815,16 +154847,18 @@
       "Bristol and West Athletic Club"
     ],
     "seasons": [
-      "2021/2022"
+      "2021/2022",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "Senior",
-      "V35"
+      "V35",
+      "V40"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2021,
-    "last_year": 2021
+    "last_year": 2026
   },
   "alex jackson": {
     "canonical_name": "Alex Jackson",
@@ -155775,7 +155809,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -156667,7 +156701,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 26,
+    "finishes": 27,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -156712,7 +156746,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 24,
+    "finishes": 25,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -157117,16 +157151,17 @@
       "2021/2022",
       "2022/2023",
       "2023/2024",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V50",
       "V55"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2021,
-    "last_year": 2025
+    "last_year": 2026
   },
   "rhys williams": {
     "canonical_name": "Rhys Williams",
@@ -157589,7 +157624,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -158469,7 +158504,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -159001,7 +159036,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -159070,7 +159105,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -159437,7 +159472,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -159461,7 +159496,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -160216,7 +160251,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -160521,7 +160556,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -161187,7 +161222,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -161319,16 +161354,17 @@
       "2022/2023",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "Senior",
       "V35"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2021,
-    "last_year": 2025
+    "last_year": 2026
   },
   "tyler dall": {
     "canonical_name": "Tyler Dall",
@@ -161534,7 +161570,7 @@
       "V40",
       "V55"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -161551,16 +161587,17 @@
       "2021/2022",
       "2022/2023",
       "2023/2024",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "Senior",
       "U23"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2021,
-    "last_year": 2025
+    "last_year": 2026
   },
   "dougal burden": {
     "canonical_name": "Dougal Burden",
@@ -161640,7 +161677,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -161772,7 +161809,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -162349,7 +162386,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 26,
+    "finishes": 27,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -162394,7 +162431,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -162825,7 +162862,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -163274,7 +163311,7 @@
       "V35",
       "V45"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -163525,7 +163562,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -163865,7 +163902,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -164101,7 +164138,7 @@
       "V35",
       "V50"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -164433,7 +164470,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -164539,7 +164576,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -164646,7 +164683,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -164708,16 +164745,17 @@
       "2021/2022",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V40",
       "V45"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2021,
-    "last_year": 2025
+    "last_year": 2026
   },
   "will phillips": {
     "canonical_name": "Will Phillips",
@@ -166013,7 +166051,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -166329,7 +166367,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -167126,18 +167164,21 @@
       "Jim Batty"
     ],
     "clubs": [
+      "Bristol and West Athletic Club",
       "Westbury Harriers"
     ],
     "seasons": [
-      "2021/2022"
+      "2021/2022",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "Senior"
+      "Senior",
+      "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2021,
-    "last_year": 2021
+    "last_year": 2026
   },
   "joss phillip": {
     "canonical_name": "Joss Phillip",
@@ -167491,7 +167532,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -167505,16 +167546,17 @@
     ],
     "seasons": [
       "2021/2022",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "Senior",
       "V50"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2021,
-    "last_year": 2025
+    "last_year": 2026
   },
   "andrew wall": {
     "canonical_name": "Andrew Wall",
@@ -167803,15 +167845,17 @@
     "seasons": [
       "2021/2022",
       "2022/2023",
-      "2023/2024"
+      "2023/2024",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
-      "Senior"
+      "Senior",
+      "V40"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2021,
-    "last_year": 2023
+    "last_year": 2026
   },
   "penny guess": {
     "canonical_name": "Penny Guess",
@@ -167948,7 +167992,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 22,
+    "finishes": 23,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -168454,7 +168498,7 @@
       "V65",
       "V70"
     ],
-    "finishes": 19,
+    "finishes": 20,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -168487,15 +168531,16 @@
     ],
     "seasons": [
       "2021/2022",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2021,
-    "last_year": 2025
+    "last_year": 2026
   },
   "daniel newton": {
     "canonical_name": "Daniel Newton",
@@ -168538,7 +168583,7 @@
       "V35",
       "V45"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -168794,7 +168839,7 @@
       "V35",
       "V50"
     ],
-    "finishes": 21,
+    "finishes": 22,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -168943,7 +168988,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2021,
     "last_year": 2026
   },
@@ -169300,7 +169345,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -169486,7 +169531,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -169533,7 +169578,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 13,
+    "finishes": 14,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -169774,7 +169819,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -170040,7 +170085,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 21,
+    "finishes": 22,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -170227,7 +170272,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -170394,7 +170439,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -172047,7 +172092,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -172147,7 +172192,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -172171,7 +172216,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -172184,15 +172229,16 @@
       "Wells City Harriers"
     ],
     "seasons": [
-      "2022/2023"
+      "2022/2023",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2022,
-    "last_year": 2022
+    "last_year": 2026
   },
   "katie o'hare": {
     "canonical_name": "Katie O'Hare",
@@ -172601,9 +172647,10 @@
     ],
     "gender": "F",
     "categories": [
-      "V55"
+      "V55",
+      "V60"
     ],
-    "finishes": 13,
+    "finishes": 14,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -172666,7 +172713,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 18,
+    "finishes": 19,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -173461,7 +173508,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -173807,7 +173854,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 19,
+    "finishes": 20,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -174012,7 +174059,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -174173,15 +174220,17 @@
       "2022/2023",
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "V35"
+      "V35",
+      "V40"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2022,
-    "last_year": 2025
+    "last_year": 2026
   },
   "ruben keating": {
     "canonical_name": "Ruben Keating",
@@ -174573,15 +174622,17 @@
     ],
     "seasons": [
       "2022/2023",
-      "2024/2025"
+      "2024/2025",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "Senior"
+      "Senior",
+      "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2022,
-    "last_year": 2024
+    "last_year": 2026
   },
   "colin pemble": {
     "canonical_name": "Colin Pemble",
@@ -174776,7 +174827,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -174976,7 +175027,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -175522,7 +175573,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -175566,7 +175617,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -175687,7 +175738,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -175798,7 +175849,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -175961,7 +176012,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -176263,7 +176314,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -176387,7 +176438,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -177029,7 +177080,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -177074,7 +177125,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -177266,7 +177317,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -177329,7 +177380,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 17,
+    "finishes": 18,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -177556,7 +177607,7 @@
       "V40",
       "V50"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -177946,7 +177997,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -178189,7 +178240,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -178252,7 +178303,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -178277,7 +178328,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -178681,7 +178732,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -178706,7 +178757,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -179009,7 +179060,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -179277,7 +179328,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -179848,7 +179899,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2022,
     "last_year": 2026
   },
@@ -179930,15 +179981,17 @@
     "seasons": [
       "2022/2023",
       "2023/2024",
-      "2024/2025"
+      "2024/2025",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
-      "V35"
+      "V35",
+      "V45"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2022,
-    "last_year": 2024
+    "last_year": 2026
   },
   "bev tucker": {
     "canonical_name": "Bev Tucker",
@@ -180274,7 +180327,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -180573,7 +180626,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -180780,7 +180833,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -180803,7 +180856,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -180845,7 +180898,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -180867,7 +180920,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -181032,7 +181085,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -181175,7 +181228,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -181216,7 +181269,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -181436,7 +181489,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -181536,7 +181589,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -182134,7 +182187,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -182274,7 +182327,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -182494,7 +182547,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -183028,7 +183081,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -183070,7 +183123,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 14,
+    "finishes": 15,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -183093,7 +183146,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -183116,7 +183169,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -183305,16 +183358,17 @@
     "seasons": [
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V40",
       "V45"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2023,
-    "last_year": 2025
+    "last_year": 2026
   },
   "ruth green": {
     "canonical_name": "Ruth Green",
@@ -183346,15 +183400,16 @@
     "seasons": [
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V45"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2023,
-    "last_year": 2025
+    "last_year": 2026
   },
   "georgina hunter": {
     "canonical_name": "Georgina Hunter",
@@ -183735,7 +183790,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -183875,7 +183930,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 13,
+    "finishes": 14,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -184074,7 +184129,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -184116,7 +184171,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 16,
+    "finishes": 17,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -185143,15 +185198,16 @@
     ],
     "seasons": [
       "2023/2024",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2023,
-    "last_year": 2025
+    "last_year": 2026
   },
   "joshua milne": {
     "canonical_name": "Joshua Milne",
@@ -185191,7 +185247,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 15,
+    "finishes": 16,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -185309,7 +185365,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -185343,16 +185399,17 @@
     "seasons": [
       "2023/2024",
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V45",
       "V50"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2023,
-    "last_year": 2025
+    "last_year": 2026
   },
   "kyle burford": {
     "canonical_name": "Kyle Burford",
@@ -185651,7 +185708,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -185773,7 +185830,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -185853,7 +185910,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -185932,7 +185989,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -186053,7 +186110,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -186416,7 +186473,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -186516,7 +186573,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -186828,7 +186885,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -186968,7 +187025,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -187861,7 +187918,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 13,
+    "finishes": 14,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -187884,7 +187941,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -188130,15 +188187,16 @@
     ],
     "seasons": [
       "2023/2024",
-      "2024/2025"
+      "2024/2025",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "Senior"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2023,
-    "last_year": 2024
+    "last_year": 2026
   },
   "katie ramsden": {
     "canonical_name": "Katie Ramsden",
@@ -188159,7 +188217,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -188346,7 +188404,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -188507,7 +188565,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -188550,7 +188608,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -188692,7 +188750,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -189143,7 +189201,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -189523,7 +189581,7 @@
       "V35",
       "V45"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -189556,15 +189614,16 @@
     ],
     "seasons": [
       "2023/2024",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V40"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2023,
-    "last_year": 2025
+    "last_year": 2026
   },
   "nick stevens": {
     "canonical_name": "Nick Stevens",
@@ -189722,7 +189781,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 12,
+    "finishes": 13,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -189743,7 +189802,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -190097,7 +190156,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -190118,7 +190177,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -190623,7 +190682,7 @@
     "categories": [
       "V75"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -190714,16 +190773,17 @@
     ],
     "seasons": [
       "2023/2024",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V65",
       "V70"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2023,
-    "last_year": 2025
+    "last_year": 2026
   },
   "kath rothwell": {
     "canonical_name": "Kath Rothwell",
@@ -190838,7 +190898,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -191096,7 +191156,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -191131,15 +191191,17 @@
       "University of Swansea"
     ],
     "seasons": [
-      "2023/2024"
+      "2023/2024",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "U23"
+      "U23",
+      "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2023,
-    "last_year": 2023
+    "last_year": 2026
   },
   "unknown-ms-1 cardiff_aac": {
     "canonical_name": "Unknown-MS-1 CARDIFF_AAC",
@@ -191603,9 +191665,10 @@
     ],
     "gender": "F",
     "categories": [
-      "Senior"
+      "Senior",
+      "V35"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -191686,7 +191749,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -191699,15 +191762,17 @@
       "Aberdare Valley AAC"
     ],
     "seasons": [
-      "2023/2024"
+      "2023/2024",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
-      "Senior"
+      "Senior",
+      "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2023,
-    "last_year": 2023
+    "last_year": 2026
   },
   "lynn sawyer": {
     "canonical_name": "Lynn Sawyer",
@@ -191727,7 +191792,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -191847,7 +191912,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2023,
     "last_year": 2026
   },
@@ -192066,15 +192131,16 @@
     ],
     "seasons": [
       "2023/2024",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2023,
-    "last_year": 2025
+    "last_year": 2026
   },
   "maggie salter": {
     "canonical_name": "Maggie Salter",
@@ -192608,7 +192674,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -192809,7 +192875,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -192831,7 +192897,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -193269,7 +193335,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -193407,7 +193473,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -193448,7 +193514,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -193509,7 +193575,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -193811,7 +193877,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -194084,16 +194150,17 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V35",
       "V40"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "ray davies (snr)": {
     "canonical_name": "Ray Davies (Snr)",
@@ -194297,15 +194364,17 @@
       "Bristol and West Athletic Club"
     ],
     "seasons": [
-      "2024/2025"
+      "2024/2025",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
-      "Senior"
+      "Senior",
+      "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2024,
-    "last_year": 2024
+    "last_year": 2026
   },
   "lauren rose": {
     "canonical_name": "Lauren Rose",
@@ -194507,7 +194576,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -194649,7 +194718,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -194670,7 +194739,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -195207,7 +195276,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -195526,7 +195595,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 11,
+    "finishes": 12,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -195726,7 +195795,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -195840,15 +195909,16 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V45"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "chris thomas": {
     "canonical_name": "Chris Thomas",
@@ -195966,7 +196036,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -196124,7 +196194,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -196178,15 +196248,17 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "U23"
+      "U23",
+      "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "alastair matheson": {
     "canonical_name": "Alastair Matheson",
@@ -196427,7 +196499,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -196566,7 +196638,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -196587,7 +196659,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -196656,6 +196728,7 @@
       "Dylan Wallek"
     ],
     "clubs": [
+      "Bristol and West Athletic Club",
       "University of the West of England"
     ],
     "seasons": [
@@ -196668,7 +196741,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -196840,15 +196913,16 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V40"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "sebastian brooks": {
     "canonical_name": "Sebastian Brooks",
@@ -196946,7 +197020,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -197035,15 +197109,17 @@
       "Clevedon AC"
     ],
     "seasons": [
-      "2024/2025"
+      "2024/2025",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "Senior"
+      "Senior",
+      "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2024,
-    "last_year": 2024
+    "last_year": 2026
   },
   "dominic hindson": {
     "canonical_name": "Dominic Hindson",
@@ -197137,15 +197213,16 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V60"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "frank schefer": {
     "canonical_name": "Frank Schefer",
@@ -197279,7 +197356,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 10,
+    "finishes": 11,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -197360,7 +197437,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -197381,7 +197458,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -197414,15 +197491,16 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V45"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "sebattian turner": {
     "canonical_name": "Sebattian Turner",
@@ -197575,7 +197653,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -197617,7 +197695,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -197639,7 +197717,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -197950,7 +198028,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -197990,7 +198068,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -198031,7 +198109,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -198198,15 +198276,16 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "sarah roderick": {
     "canonical_name": "Sarah Roderick",
@@ -198343,7 +198422,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 9,
+    "finishes": 10,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -198520,7 +198599,7 @@
     "categories": [
       "V60"
     ],
-    "finishes": 8,
+    "finishes": 9,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -199030,16 +199109,17 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V45",
       "V50"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "richard giddy": {
     "canonical_name": "Richard Giddy",
@@ -199256,7 +199336,7 @@
     "categories": [
       "V70"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -199317,7 +199397,7 @@
     "categories": [
       "V60"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -199477,7 +199557,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -199498,7 +199578,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -199580,7 +199660,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -199619,7 +199699,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2024,
     "last_year": 2026
   },
@@ -199893,15 +199973,16 @@
     ],
     "seasons": [
       "2024/2025",
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V60"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2024,
-    "last_year": 2025
+    "last_year": 2026
   },
   "sinead griffiths": {
     "canonical_name": "Sinead Griffiths",
@@ -200278,15 +200359,17 @@
       "Westbury Harriers"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
+      "Senior",
       "U23"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "piers de voil": {
     "canonical_name": "Piers De Voil",
@@ -200420,7 +200503,7 @@
       "Senior",
       "V50"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -200481,7 +200564,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -200532,15 +200615,17 @@
       "University of Swansea"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "U23"
+      "U23",
+      "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "ryan worlock-morgan": {
     "canonical_name": "Ryan Worlock-Morgan",
@@ -200578,7 +200663,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -200772,7 +200857,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -200785,15 +200870,16 @@
       "Parc Bryn Bach Running Club"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V35"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "tom hall": {
     "canonical_name": "Tom Hall",
@@ -200852,7 +200938,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -200893,7 +200979,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -200970,7 +201056,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201029,7 +201115,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201106,7 +201192,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201184,7 +201270,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201223,7 +201309,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201243,7 +201329,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201301,7 +201387,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201419,7 +201505,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201612,7 +201698,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201633,7 +201719,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201674,7 +201760,7 @@
       "V55",
       "V60"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -201728,15 +201814,16 @@
       "Caerleon RC"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V40"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "richard williams": {
     "canonical_name": "Richard Williams",
@@ -201812,7 +201899,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -202081,7 +202168,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -202254,7 +202341,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -202560,15 +202647,16 @@
       "Parc Bryn Bach Running Club"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "Senior"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "amelia williams": {
     "canonical_name": "Amelia Williams",
@@ -202636,15 +202724,17 @@
       "Cardiff University AC"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
+      "Senior",
       "U23"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "beatrice rusby": {
     "canonical_name": "Beatrice Rusby",
@@ -202664,7 +202754,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -202837,7 +202927,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -202878,7 +202968,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -202918,7 +203008,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -202938,7 +203028,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203158,7 +203248,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203198,7 +203288,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203211,15 +203301,16 @@
       "Pont-y-Pwl & District Runners"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "angharad croot": {
     "canonical_name": "Angharad Croot",
@@ -203313,7 +203404,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203680,7 +203771,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203701,7 +203792,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203759,7 +203850,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203779,7 +203870,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203877,7 +203968,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -203993,7 +204084,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -204110,7 +204201,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -204168,7 +204259,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -204287,7 +204378,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -204307,7 +204398,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 7,
+    "finishes": 8,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -204541,7 +204632,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -204774,7 +204865,7 @@
       "V40",
       "V45"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -204794,7 +204885,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -204948,7 +205039,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -205083,7 +205174,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -205180,7 +205271,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -205200,7 +205291,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -205347,15 +205438,16 @@
       "Clevedon AC"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V60"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "james harvey": {
     "canonical_name": "James Harvey",
@@ -205393,7 +205485,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -205525,15 +205617,17 @@
       "Pegasus Running Club Cardiff"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
-      "V45"
+      "V45",
+      "V50"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "alex haycock": {
     "canonical_name": "Alex Haycock",
@@ -205706,7 +205800,7 @@
       "Senior",
       "V35"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -205863,7 +205957,7 @@
       "V60",
       "V65"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -206133,7 +206227,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -206210,7 +206304,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 6,
+    "finishes": 7,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -206537,7 +206631,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -206590,15 +206684,16 @@
       "Caerphilly Running Club"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "bethan griffiths": {
     "canonical_name": "Bethan Griffiths",
@@ -206788,7 +206883,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 5,
+    "finishes": 6,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -206926,7 +207021,7 @@
       "V45",
       "V50"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -206984,7 +207079,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -207294,7 +207389,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -207423,15 +207518,16 @@
       "Griffithstown Harriers AAC"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V45"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "florence waddington": {
     "canonical_name": "Florence Waddington",
@@ -207526,7 +207622,7 @@
       "V50",
       "V55"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -207673,15 +207769,16 @@
       "Parc Bryn Bach Running Club"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "evan hywel price": {
     "canonical_name": "Evan Hywel Price",
@@ -207739,7 +207836,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -207809,15 +207906,16 @@
       "Wells City Harriers"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "V50"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "michael smith": {
     "canonical_name": "Michael Smith",
@@ -207874,7 +207972,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -208047,7 +208145,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -208106,7 +208204,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -208185,7 +208283,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -208351,15 +208449,16 @@
       "Clevedon AC"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V45"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "bonnie collins": {
     "canonical_name": "Bonnie Collins",
@@ -208447,15 +208546,16 @@
       "Bristol and West Athletic Club"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "daisy guilor": {
     "canonical_name": "Daisy Guilor",
@@ -208474,7 +208574,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -208544,15 +208644,16 @@
       "North Somerset AC"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "F",
     "categories": [
       "V50"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "samantha taylor-frost": {
     "canonical_name": "Samantha Taylor-Frost",
@@ -208647,7 +208748,7 @@
       "V35",
       "V40"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -208743,7 +208844,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -208877,7 +208978,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209013,7 +209114,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209034,7 +209135,7 @@
       "Senior",
       "U23"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209054,7 +209155,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209166,15 +209267,16 @@
       "Great Western Runners"
     ],
     "seasons": [
-      "2025/2026"
+      "2025/2026",
+      "2026/2027"
     ],
     "gender": "M",
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2025,
-    "last_year": 2025
+    "last_year": 2026
   },
   "andrew chadwick": {
     "canonical_name": "Andrew Chadwick",
@@ -209211,7 +209313,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209365,7 +209467,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209444,7 +209546,7 @@
       "U23",
       "V24"
     ],
-    "finishes": 4,
+    "finishes": 5,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209560,7 +209662,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 3,
+    "finishes": 4,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209714,7 +209816,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -209911,7 +210013,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2025,
     "last_year": 2026
   },
@@ -210083,7 +210185,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210121,7 +210223,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210140,7 +210242,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210216,7 +210318,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210235,7 +210337,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210273,7 +210375,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210292,7 +210394,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210311,7 +210413,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210349,7 +210451,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210425,7 +210527,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210444,7 +210546,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210539,7 +210641,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210634,7 +210736,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210691,7 +210793,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210729,7 +210831,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210748,7 +210850,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210767,7 +210869,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210786,7 +210888,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210805,7 +210907,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210843,7 +210945,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210900,7 +211002,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -210995,7 +211097,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211052,7 +211154,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211128,7 +211230,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211166,7 +211268,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211299,7 +211401,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211337,7 +211439,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211432,7 +211534,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211470,7 +211572,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211546,7 +211648,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211584,7 +211686,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211736,7 +211838,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211772,9 +211874,10 @@
     ],
     "gender": "M",
     "categories": [
-      "V45"
+      "V45",
+      "V50"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211831,7 +211934,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -211907,7 +212010,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212059,7 +212162,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212078,7 +212181,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212116,7 +212219,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212135,7 +212238,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212154,7 +212257,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212173,7 +212276,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212211,7 +212314,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212306,7 +212409,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212401,7 +212504,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212420,7 +212523,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212458,7 +212561,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212515,7 +212618,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212534,7 +212637,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212553,7 +212656,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212572,7 +212675,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212591,7 +212694,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212610,7 +212713,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212648,7 +212751,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212667,7 +212770,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212686,7 +212789,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212705,7 +212808,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212801,7 +212904,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212934,7 +213037,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -212953,7 +213056,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213029,7 +213132,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213048,7 +213151,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213086,7 +213189,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 2,
+    "finishes": 3,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213162,7 +213265,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213200,7 +213303,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213238,7 +213341,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213352,7 +213455,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213371,7 +213474,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213409,7 +213512,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213447,7 +213550,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213466,7 +213569,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213485,7 +213588,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213504,7 +213607,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213542,7 +213645,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213599,7 +213702,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213656,7 +213759,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213732,7 +213835,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213770,7 +213873,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213865,7 +213968,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213941,7 +214044,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -213979,7 +214082,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214093,7 +214196,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214188,7 +214291,7 @@
     "categories": [
       "V35"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214321,7 +214424,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214378,7 +214481,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214416,7 +214519,7 @@
     "categories": [
       "V60"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214549,7 +214652,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214606,7 +214709,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214777,7 +214880,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214929,7 +215032,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214948,7 +215051,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -214967,7 +215070,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215024,7 +215127,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215081,7 +215184,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215119,7 +215222,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215138,7 +215241,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215157,7 +215260,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215176,7 +215279,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215214,7 +215317,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215233,7 +215336,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215252,7 +215355,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215328,7 +215431,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215366,7 +215469,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215404,7 +215507,7 @@
     "categories": [
       "Senior"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215518,7 +215621,7 @@
     "categories": [
       "V55"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215651,7 +215754,7 @@
     "categories": [
       "V50"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215708,7 +215811,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215727,7 +215830,7 @@
     "categories": [
       "V24"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215746,7 +215849,7 @@
     "categories": [
       "V40"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215917,7 +216020,7 @@
     "categories": [
       "V65"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -215955,7 +216058,7 @@
     "categories": [
       "V45"
     ],
-    "finishes": 1,
+    "finishes": 2,
     "first_year": 2026,
     "last_year": 2026
   },
@@ -216030,6 +216133,956 @@
     "gender": "F",
     "categories": [
       "V40"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "mark duffett": {
+    "canonical_name": "Mark Duffett",
+    "raw_names": [
+      "Mark Duffett"
+    ],
+    "clubs": [
+      "Wells City Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V35"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "jake keast": {
+    "canonical_name": "Jake Keast",
+    "raw_names": [
+      "Jake Keast"
+    ],
+    "clubs": [
+      "CDF Runners"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "tony james": {
+    "canonical_name": "Tony James",
+    "raw_names": [
+      "Tony James"
+    ],
+    "clubs": [
+      "Bristol and West Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "riley thomas": {
+    "canonical_name": "Riley Thomas",
+    "raw_names": [
+      "Riley Thomas"
+    ],
+    "clubs": [
+      "University of the West of England"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "jack harwood": {
+    "canonical_name": "Jack Harwood",
+    "raw_names": [
+      "Jack Harwood"
+    ],
+    "clubs": [
+      "Cardiff University AC"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "benjamin d'souza": {
+    "canonical_name": "Benjamin D'Souza",
+    "raw_names": [
+      "Benjamin D'Souza"
+    ],
+    "clubs": [
+      "Cardiff University AC"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "iwan bowen-rees": {
+    "canonical_name": "Iwan Bowen-Rees",
+    "raw_names": [
+      "Iwan Bowen-Rees"
+    ],
+    "clubs": [
+      "Taf Running & Orienteering Teams"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "pete ward": {
+    "canonical_name": "Pete Ward",
+    "raw_names": [
+      "Pete Ward"
+    ],
+    "clubs": [
+      "Chepstow Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V55"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "will singer": {
+    "canonical_name": "Will Singer",
+    "raw_names": [
+      "Will Singer"
+    ],
+    "clubs": [
+      "Gloucester Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "yichuan xia": {
+    "canonical_name": "Yichuan Xia",
+    "raw_names": [
+      "Yichuan Xia"
+    ],
+    "clubs": [
+      "Bristol University"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "nick moore": {
+    "canonical_name": "Nick Moore",
+    "raw_names": [
+      "Nick Moore"
+    ],
+    "clubs": [
+      "Clevedon AC"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V40"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "jim fouracre": {
+    "canonical_name": "Jim Fouracre",
+    "raw_names": [
+      "Jim Fouracre"
+    ],
+    "clubs": [
+      "Bristol and West Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V40"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "raul santos rodriguez": {
+    "canonical_name": "Raul Santos Rodriguez",
+    "raw_names": [
+      "Raul Santos Rodriguez"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V40"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "jimmy staveley": {
+    "canonical_name": "Jimmy Staveley",
+    "raw_names": [
+      "Jimmy Staveley"
+    ],
+    "clubs": [
+      "Carmarthen & District Harriers AC"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "oliver wilderman": {
+    "canonical_name": "Oliver Wilderman",
+    "raw_names": [
+      "Oliver Wilderman"
+    ],
+    "clubs": [
+      "University of Swansea"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "jonathan hayes": {
+    "canonical_name": "Jonathan Hayes",
+    "raw_names": [
+      "Jonathan Hayes"
+    ],
+    "clubs": [
+      "Wells City Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V45"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "will hopkins": {
+    "canonical_name": "Will Hopkins",
+    "raw_names": [
+      "Will Hopkins"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V35"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "louis vis": {
+    "canonical_name": "Louis Vis",
+    "raw_names": [
+      "Louis Vis"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "adam symington": {
+    "canonical_name": "Adam Symington",
+    "raw_names": [
+      "Adam Symington"
+    ],
+    "clubs": [
+      "Bristol and West Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "ewan lennard": {
+    "canonical_name": "Ewan Lennard",
+    "raw_names": [
+      "Ewan Lennard"
+    ],
+    "clubs": [
+      "University of Swansea"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "stuart diamond": {
+    "canonical_name": "Stuart Diamond",
+    "raw_names": [
+      "Stuart Diamond"
+    ],
+    "clubs": [
+      "Weston Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V55"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "henry ingleson": {
+    "canonical_name": "Henry Ingleson",
+    "raw_names": [
+      "Henry Ingleson"
+    ],
+    "clubs": [
+      "Guest"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "roger coombs": {
+    "canonical_name": "Roger Coombs",
+    "raw_names": [
+      "Roger Coombs"
+    ],
+    "clubs": [
+      "Swansea Harriers Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V60"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "erik dirdal": {
+    "canonical_name": "Erik Dirdal",
+    "raw_names": [
+      "Erik Dirdal"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V55"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "lloyd horrobin": {
+    "canonical_name": "Lloyd Horrobin",
+    "raw_names": [
+      "Lloyd Horrobin"
+    ],
+    "clubs": [
+      "Griffithstown Harriers AAC"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "M",
+    "categories": [
+      "V35"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "florence tibbatts": {
+    "canonical_name": "Florence Tibbatts",
+    "raw_names": [
+      "Florence Tibbatts"
+    ],
+    "clubs": [
+      "Wells City Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "unknown bristol_and_west": {
+    "canonical_name": "Unknown Bristol_and_West",
+    "raw_names": [
+      "Unknown Bristol_and_West"
+    ],
+    "clubs": [
+      "Bristol and West Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "erin andrews": {
+    "canonical_name": "Erin Andrews",
+    "raw_names": [
+      "Erin Andrews"
+    ],
+    "clubs": [
+      "Bridgend Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "lucy bell": {
+    "canonical_name": "Lucy Bell",
+    "raw_names": [
+      "Lucy Bell"
+    ],
+    "clubs": [
+      "Bristol University"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "clare jolliffe": {
+    "canonical_name": "Clare JOLLIFFE",
+    "raw_names": [
+      "Clare JOLLIFFE"
+    ],
+    "clubs": [
+      "Bristol and West Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V60"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "olivia murray": {
+    "canonical_name": "Olivia Murray",
+    "raw_names": [
+      "Olivia Murray"
+    ],
+    "clubs": [
+      "Pontypridd Roadents Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "sophie bruce": {
+    "canonical_name": "Sophie Bruce",
+    "raw_names": [
+      "Sophie Bruce"
+    ],
+    "clubs": [
+      "Stroud & District Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V45"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "lucy ellis": {
+    "canonical_name": "Lucy Ellis",
+    "raw_names": [
+      "Lucy Ellis"
+    ],
+    "clubs": [
+      "Great Western Runners"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V40"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "mae blower": {
+    "canonical_name": "Mae Blower",
+    "raw_names": [
+      "Mae Blower"
+    ],
+    "clubs": [
+      "University of the West of England"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "abigail simmons": {
+    "canonical_name": "Abigail Simmons",
+    "raw_names": [
+      "Abigail Simmons"
+    ],
+    "clubs": [
+      "Port Talbot Harriers & AC"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V40"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "kate russel": {
+    "canonical_name": "Kate Russel",
+    "raw_names": [
+      "Kate Russel"
+    ],
+    "clubs": [
+      "Bristol University"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "lisa bowker": {
+    "canonical_name": "Lisa Bowker",
+    "raw_names": [
+      "Lisa Bowker"
+    ],
+    "clubs": [
+      "Brecon Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V45"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "lorna payton": {
+    "canonical_name": "Lorna Payton",
+    "raw_names": [
+      "Lorna Payton"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "amber dobson": {
+    "canonical_name": "Amber Dobson",
+    "raw_names": [
+      "Amber Dobson"
+    ],
+    "clubs": [
+      "University of the West of England"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "katie ronald": {
+    "canonical_name": "Katie Ronald",
+    "raw_names": [
+      "Katie Ronald"
+    ],
+    "clubs": [
+      "Bristol and West Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V50"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "sophie lewis": {
+    "canonical_name": "Sophie Lewis",
+    "raw_names": [
+      "Sophie Lewis"
+    ],
+    "clubs": [
+      "University of the West of England"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "latife \u00e7\u00f6mlek mcfadyen": {
+    "canonical_name": "Latife \u00c7\u00f6mlek McFadyen",
+    "raw_names": [
+      "Latife \u00c7\u00f6mlek McFadyen"
+    ],
+    "clubs": [
+      "Bristol and West Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V55"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "fiona wookey": {
+    "canonical_name": "Fiona Wookey",
+    "raw_names": [
+      "Fiona Wookey"
+    ],
+    "clubs": [
+      "Bridgend Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V60"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "julianne kirkpatrick": {
+    "canonical_name": "Julianne Kirkpatrick",
+    "raw_names": [
+      "Julianne Kirkpatrick"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V35"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "michelle bower": {
+    "canonical_name": "Michelle Bower",
+    "raw_names": [
+      "Michelle Bower"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V50"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "lilia killourhey": {
+    "canonical_name": "Lilia Killourhey",
+    "raw_names": [
+      "Lilia Killourhey"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "sophie hartley": {
+    "canonical_name": "Sophie Hartley",
+    "raw_names": [
+      "Sophie Hartley"
+    ],
+    "clubs": [
+      "Weston Athletic Club"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V24"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "lowri prosser": {
+    "canonical_name": "Lowri Prosser",
+    "raw_names": [
+      "Lowri Prosser"
+    ],
+    "clubs": [
+      "Aberdare Valley AAC"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V35"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "abigail sullivan": {
+    "canonical_name": "Abigail Sullivan",
+    "raw_names": [
+      "Abigail Sullivan"
+    ],
+    "clubs": [
+      "Aberdare Valley AAC"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "Senior"
+    ],
+    "finishes": 1,
+    "first_year": 2026,
+    "last_year": 2026
+  },
+  "catherine flageul": {
+    "canonical_name": "Catherine Flageul",
+    "raw_names": [
+      "Catherine Flageul"
+    ],
+    "clubs": [
+      "Westbury Harriers"
+    ],
+    "seasons": [
+      "2026/2027"
+    ],
+    "gender": "F",
+    "categories": [
+      "V50"
     ],
     "finishes": 1,
     "first_year": 2026,

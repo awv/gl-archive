@@ -124632,5 +124632,1152 @@
         ]
       }
     ]
+  },
+  {
+    "season": "2026/2027",
+    "season_key": "2026_2027",
+    "match": 3,
+    "venue": "Blaise Castle, Bristol",
+    "date": "5 December 2026",
+    "divisions": [
+      {
+        "division": "Senior Men Division 1",
+        "gender": "M",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Bristol and West Athletic Club",
+            "pts": 1578,
+            "cum_pts": 6044,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 2,
+            "team": "Wells City Harriers",
+            "pts": 1573,
+            "cum_pts": 5763,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 3,
+            "team": "Westbury Harriers",
+            "pts": 1567,
+            "cum_pts": 5573,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 4,
+            "team": "Parc Bryn Bach Running Club",
+            "pts": 1544,
+            "cum_pts": 5834,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 5,
+            "team": "Bristol University",
+            "pts": 1449,
+            "cum_pts": 5303,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 6,
+            "team": "Les Croupiers Running Club",
+            "pts": 1448,
+            "cum_pts": 5669,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 7,
+            "team": "Clevedon AC",
+            "pts": 1432,
+            "cum_pts": 4819,
+            "cum_pos": "9"
+          },
+          {
+            "pos": 8,
+            "team": "Aberdare Valley A.A.C",
+            "pts": 1273,
+            "cum_pts": 5121,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 9,
+            "team": "Pontypridd Roadents Athletic Club",
+            "pts": 1232,
+            "cum_pts": 5260,
+            "cum_pos": "7"
+          },
+          {
+            "pos": 10,
+            "team": "University of Swansea",
+            "pts": 924,
+            "cum_pts": 3485,
+            "cum_pos": "12"
+          },
+          {
+            "pos": 11,
+            "team": "Neath Harriers",
+            "pts": 720,
+            "cum_pts": 4362,
+            "cum_pos": "11"
+          },
+          {
+            "pos": 12,
+            "team": "Swansea Harriers Athletic Club",
+            "pts": 447,
+            "cum_pts": 4722,
+            "cum_pos": "10"
+          }
+        ]
+      },
+      {
+        "division": "Senior Men Division 2",
+        "gender": "M",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Brecon Athletic Club",
+            "pts": 1287,
+            "cum_pts": 4834,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 2,
+            "team": "Pont-y-Pwl & District Runners",
+            "pts": 1208,
+            "cum_pts": 4437,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 3,
+            "team": "Chepstow Harriers",
+            "pts": 1103,
+            "cum_pts": 4106,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 4,
+            "team": "North Somerset",
+            "pts": 1098,
+            "cum_pts": 4368,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 5,
+            "team": "Lliswerry Runners",
+            "pts": 1027,
+            "cum_pts": 4430,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 6,
+            "team": "Amman Valley Harriers",
+            "pts": 683,
+            "cum_pts": 2910,
+            "cum_pos": "9"
+          },
+          {
+            "pos": 7,
+            "team": "CDF Runners",
+            "pts": 678,
+            "cum_pts": 3306,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 8,
+            "team": "Penarth and Dinas Runners",
+            "pts": 547,
+            "cum_pts": 2588,
+            "cum_pos": "11"
+          },
+          {
+            "pos": 9,
+            "team": "San Domenico Road Runners Club",
+            "pts": 433,
+            "cum_pts": 3287,
+            "cum_pos": "7"
+          },
+          {
+            "pos": 10,
+            "team": "Bridgend Athletic Club",
+            "pts": 180,
+            "cum_pts": 3270,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 11,
+            "team": "Forest of Dean Athletic Club",
+            "pts": 107,
+            "cum_pts": 2786,
+            "cum_pos": "10"
+          }
+        ]
+      },
+      {
+        "division": "Senior Men Division 3",
+        "gender": "M",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Cardiff University AC",
+            "pts": 1444,
+            "cum_pts": 5749,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 2,
+            "team": "Caldicot Running Club",
+            "pts": 1077,
+            "cum_pts": 3317,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 3,
+            "team": "Taf Running & Orienteering Teams",
+            "pts": 731,
+            "cum_pts": 2508,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 4,
+            "team": "Caerleon RC",
+            "pts": 665,
+            "cum_pts": 3216,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 5,
+            "team": "Newport Harriers",
+            "pts": 448,
+            "cum_pts": 2754,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 6,
+            "team": "Islwyn Running Club",
+            "pts": 397,
+            "cum_pts": 2158,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 7,
+            "team": "Pembrokeshire Harriers",
+            "pts": 331,
+            "cum_pts": 2073,
+            "cum_pos": "9"
+          },
+          {
+            "pos": 8,
+            "team": "Cardiff Amateur Athletic Club",
+            "pts": 292,
+            "cum_pts": 4624,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 9,
+            "team": "3M Gorseinon Road Runners",
+            "pts": 257,
+            "cum_pts": 1579,
+            "cum_pos": "10"
+          },
+          {
+            "pos": 10,
+            "team": "Micky Morris Racing Team",
+            "pts": 247,
+            "cum_pts": 2424,
+            "cum_pos": "7"
+          },
+          {
+            "pos": 11,
+            "team": "Port Talbot Harriers & A. C.",
+            "pts": 136,
+            "cum_pts": 1353,
+            "cum_pos": "11"
+          }
+        ]
+      },
+      {
+        "division": "Senior Men Division 4",
+        "gender": "M",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Spirit of Monmouth",
+            "pts": 851,
+            "cum_pts": 3067,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 2,
+            "team": "University of the West of England",
+            "pts": 591,
+            "cum_pts": 2963,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 3,
+            "team": "Carmarthen & District Harriers A.C.",
+            "pts": 564,
+            "cum_pts": 2495,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 4,
+            "team": "Great Western Runners",
+            "pts": 429,
+            "cum_pts": 430,
+            "cum_pos": "11"
+          },
+          {
+            "pos": 5,
+            "team": "Rhondda Valley Runners",
+            "pts": 315,
+            "cum_pts": 2066,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 6,
+            "team": "Rhondda A.C.",
+            "pts": 296,
+            "cum_pts": 1912,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 7,
+            "team": "Fairwater Runners",
+            "pts": 224,
+            "cum_pts": 1083,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 8,
+            "team": "Griffithstown Harriers A.A.C.",
+            "pts": 176,
+            "cum_pts": 740,
+            "cum_pos": "9"
+          },
+          {
+            "pos": 9,
+            "team": "Pegasus Running Club Cardiff",
+            "pts": 64,
+            "cum_pts": 116,
+            "cum_pos": "17"
+          },
+          {
+            "pos": 10,
+            "team": "Caerphilly Running Club",
+            "pts": 47,
+            "cum_pts": 787,
+            "cum_pos": "7"
+          }
+        ]
+      },
+      {
+        "division": "Senior Men B Division",
+        "gender": "M",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Bristol and West Athletic Club",
+            "pts": 1474,
+            "cum_pts": 5700,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 2,
+            "team": "Parc Bryn Bach Running Club",
+            "pts": 1286,
+            "cum_pts": 5054,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 3,
+            "team": "Les Croupiers Running Club",
+            "pts": 1238,
+            "cum_pts": 4913,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 4,
+            "team": "Wells City Harriers",
+            "pts": 1109,
+            "cum_pts": 4224,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 5,
+            "team": "Westbury Harriers",
+            "pts": 1003,
+            "cum_pts": 3598,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 6,
+            "team": "Chepstow Harriers",
+            "pts": 782,
+            "cum_pts": 2051,
+            "cum_pos": "11"
+          },
+          {
+            "pos": 7,
+            "team": "Clevedon AC",
+            "pts": 757,
+            "cum_pts": 2037,
+            "cum_pos": "12"
+          },
+          {
+            "pos": 8,
+            "team": "Aberdare Valley A.A.C",
+            "pts": 625,
+            "cum_pts": 3178,
+            "cum_pos": "7"
+          },
+          {
+            "pos": 9,
+            "team": "Bristol University",
+            "pts": 555,
+            "cum_pts": 2006,
+            "cum_pos": "13"
+          },
+          {
+            "pos": 10,
+            "team": "Cardiff University AC",
+            "pts": 545,
+            "cum_pts": 2777,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 11,
+            "team": "Pont-y-Pwl & District Runners",
+            "pts": 482,
+            "cum_pts": 1507,
+            "cum_pos": "16"
+          },
+          {
+            "pos": 12,
+            "team": "Pontypridd Roadents Athletic Club",
+            "pts": 378,
+            "cum_pts": 3343,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 13,
+            "team": "North Somerset",
+            "pts": 346,
+            "cum_pts": 1907,
+            "cum_pos": "14"
+          },
+          {
+            "pos": 14,
+            "team": "Brecon Athletic Club",
+            "pts": 313,
+            "cum_pts": 1613,
+            "cum_pos": "15"
+          },
+          {
+            "pos": 15,
+            "team": "Caldicot Running Club",
+            "pts": 266,
+            "cum_pts": 709,
+            "cum_pos": "24"
+          },
+          {
+            "pos": 16,
+            "team": "University of Swansea",
+            "pts": 248,
+            "cum_pts": 310,
+            "cum_pos": "30"
+          },
+          {
+            "pos": 17,
+            "team": "Caerleon RC",
+            "pts": 103,
+            "cum_pts": 1108,
+            "cum_pos": "19"
+          },
+          {
+            "pos": 18,
+            "team": "Spirit of Monmouth",
+            "pts": 77,
+            "cum_pts": 479,
+            "cum_pos": "28"
+          },
+          {
+            "pos": 19,
+            "team": "Weston Athletic Club",
+            "pts": 71,
+            "cum_pts": 71,
+            "cum_pos": "34"
+          },
+          {
+            "pos": 20,
+            "team": "Taf Running & Orienteering Teams",
+            "pts": 44,
+            "cum_pts": 372,
+            "cum_pos": "29"
+          },
+          {
+            "pos": 21,
+            "team": "Lliswerry Runners",
+            "pts": 9,
+            "cum_pts": 2562,
+            "cum_pos": "9"
+          }
+        ]
+      },
+      {
+        "division": "Senior Men Reserve Division",
+        "gender": "M",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Bristol and West Athletic Club     'C'",
+            "pts": 1241,
+            "cum_pts": 4776,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 2,
+            "team": "Les Croupiers Running Club     'C'",
+            "pts": 1041,
+            "cum_pts": 4251,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 3,
+            "team": "Parc Bryn Bach Running Club     'C'",
+            "pts": 841,
+            "cum_pts": 3302,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 4,
+            "team": "Bristol and West Athletic Club     'D'",
+            "pts": 838,
+            "cum_pts": 3673,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 5,
+            "team": "Les Croupiers Running Club     'D'",
+            "pts": 699,
+            "cum_pts": 3508,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 6,
+            "team": "Wells City Harriers     'C'",
+            "pts": 680,
+            "cum_pts": 2254,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 7,
+            "team": "Bristol and West Athletic Club     'E'",
+            "pts": 572,
+            "cum_pts": 2618,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 8,
+            "team": "Westbury Harriers     'C'",
+            "pts": 551,
+            "cum_pts": 1483,
+            "cum_pos": "10"
+          },
+          {
+            "pos": 9,
+            "team": "Westbury Harriers     'D'",
+            "pts": 310,
+            "cum_pts": 341,
+            "cum_pos": "29"
+          },
+          {
+            "pos": 10,
+            "team": "Wells City Harriers     'D'",
+            "pts": 265,
+            "cum_pts": 848,
+            "cum_pos": "18"
+          },
+          {
+            "pos": 11,
+            "team": "Clevedon AC     'C'",
+            "pts": 226,
+            "cum_pts": 581,
+            "cum_pos": "23"
+          },
+          {
+            "pos": 12,
+            "team": "Chepstow Harriers     'C'",
+            "pts": 204,
+            "cum_pts": 572,
+            "cum_pos": "24"
+          },
+          {
+            "pos": 13,
+            "team": "Aberdare Valley A.A.C     'C'",
+            "pts": 141,
+            "cum_pts": 1444,
+            "cum_pos": "12"
+          },
+          {
+            "pos": 14,
+            "team": "Parc Bryn Bach Running Club     'D'",
+            "pts": 138,
+            "cum_pts": 1373,
+            "cum_pos": "14"
+          },
+          {
+            "pos": 15,
+            "team": "Westbury Harriers     'E'",
+            "pts": 135,
+            "cum_pts": 135,
+            "cum_pos": "34"
+          },
+          {
+            "pos": 16,
+            "team": "Bristol and West Athletic Club     'F'",
+            "pts": 111,
+            "cum_pts": 1288,
+            "cum_pos": "15"
+          },
+          {
+            "pos": 17,
+            "team": "Les Croupiers Running Club     'E'",
+            "pts": 25,
+            "cum_pts": 2430,
+            "cum_pos": "7"
+          }
+        ]
+      },
+      {
+        "division": "Senior Women Division 1",
+        "gender": "F",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Bristol and West Athletic Club",
+            "pts": 1290,
+            "cum_pts": 4490,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 2,
+            "team": "Les Croupiers Running Club",
+            "pts": 1259,
+            "cum_pts": 4598,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 3,
+            "team": "Parc Bryn Bach Running Club",
+            "pts": 1213,
+            "cum_pts": 4243,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 4,
+            "team": "Cardiff University AC",
+            "pts": 1198,
+            "cum_pts": 4151,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 5,
+            "team": "Westbury Harriers",
+            "pts": 1121,
+            "cum_pts": 4033,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 6,
+            "team": "North Somerset",
+            "pts": 863,
+            "cum_pts": 2912,
+            "cum_pos": "9"
+          },
+          {
+            "pos": 7,
+            "team": "Chepstow Harriers",
+            "pts": 795,
+            "cum_pts": 3102,
+            "cum_pos": "7"
+          },
+          {
+            "pos": 8,
+            "team": "Lliswerry Runners",
+            "pts": 791,
+            "cum_pts": 3344,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 9,
+            "team": "Aberdare Valley A.A.C",
+            "pts": 507,
+            "cum_pts": 2192,
+            "cum_pos": "11"
+          },
+          {
+            "pos": 10,
+            "team": "Swansea Harriers Athletic Club",
+            "pts": 488,
+            "cum_pts": 3015,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 11,
+            "team": "Penarth and Dinas Runners",
+            "pts": 399,
+            "cum_pts": 2757,
+            "cum_pos": "10"
+          },
+          {
+            "pos": 12,
+            "team": "Taf Running & Orienteering Teams",
+            "pts": 174,
+            "cum_pts": 2143,
+            "cum_pos": "12"
+          }
+        ]
+      },
+      {
+        "division": "Senior Women Division 2",
+        "gender": "F",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Wells City Harriers",
+            "pts": 1109,
+            "cum_pts": 3822,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 2,
+            "team": "Bristol University",
+            "pts": 1101,
+            "cum_pts": 3223,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 3,
+            "team": "Clevedon AC",
+            "pts": 1013,
+            "cum_pts": 3616,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 4,
+            "team": "Bridgend Athletic Club",
+            "pts": 839,
+            "cum_pts": 2902,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 5,
+            "team": "Brecon Athletic Club",
+            "pts": 794,
+            "cum_pts": 2934,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 6,
+            "team": "Spirit of Monmouth",
+            "pts": 778,
+            "cum_pts": 2568,
+            "cum_pos": "7"
+          },
+          {
+            "pos": 7,
+            "team": "Pont-y-Pwl & District Runners",
+            "pts": 638,
+            "cum_pts": 1623,
+            "cum_pos": "12"
+          },
+          {
+            "pos": 8,
+            "team": "San Domenico Road Runners Club",
+            "pts": 587,
+            "cum_pts": 3016,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 9,
+            "team": "University of Swansea",
+            "pts": 497,
+            "cum_pts": 1934,
+            "cum_pos": "11"
+          },
+          {
+            "pos": 10,
+            "team": "Pontypridd Roadents Athletic Club",
+            "pts": 419,
+            "cum_pts": 1943,
+            "cum_pos": "10"
+          },
+          {
+            "pos": 11,
+            "team": "Amman Valley Harriers",
+            "pts": 274,
+            "cum_pts": 2385,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 12,
+            "team": "Neath Harriers",
+            "pts": 249,
+            "cum_pts": 1965,
+            "cum_pos": "9"
+          }
+        ]
+      },
+      {
+        "division": "Senior Women Division 3",
+        "gender": "F",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "CDF Runners",
+            "pts": 804,
+            "cum_pts": 3408,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 2,
+            "team": "Caerleon RC",
+            "pts": 637,
+            "cum_pts": 3214,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 3,
+            "team": "Gloucester Athletic Club",
+            "pts": 622,
+            "cum_pts": 1942,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 4,
+            "team": "University of the West of England",
+            "pts": 419,
+            "cum_pts": 714,
+            "cum_pos": "18"
+          },
+          {
+            "pos": 5,
+            "team": "Caldicot Running Club",
+            "pts": 357,
+            "cum_pts": 1246,
+            "cum_pos": "9="
+          },
+          {
+            "pos": 6,
+            "team": "Cardiff Metropolitan University",
+            "pts": 243,
+            "cum_pts": 1246,
+            "cum_pos": "9"
+          },
+          {
+            "pos": 7,
+            "team": "Great Western Runners",
+            "pts": 238,
+            "cum_pts": 461,
+            "cum_pos": "22"
+          },
+          {
+            "pos": 8,
+            "team": "Griffithstown Harriers A.A.C.",
+            "pts": 232,
+            "cum_pts": 1593,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 9,
+            "team": "Port Talbot Harriers & A. C.",
+            "pts": 219,
+            "cum_pts": 869,
+            "cum_pos": "17"
+          },
+          {
+            "pos": 10,
+            "team": "Pembrokeshire Harriers",
+            "pts": 213,
+            "cum_pts": 884,
+            "cum_pos": "15"
+          },
+          {
+            "pos": 11,
+            "team": "Islwyn Running Club",
+            "pts": 209,
+            "cum_pts": 1981,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 12,
+            "team": "Caerphilly Running Club",
+            "pts": 191,
+            "cum_pts": 683,
+            "cum_pos": "20"
+          },
+          {
+            "pos": 13,
+            "team": "Llanelli Amateur Athletic Club",
+            "pts": 184,
+            "cum_pts": 1491,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 14,
+            "team": "3M Gorseinon Road Runners",
+            "pts": 121,
+            "cum_pts": 1575,
+            "cum_pos": "7"
+          },
+          {
+            "pos": 15,
+            "team": "Fairwater Runners",
+            "pts": 102,
+            "cum_pts": 881,
+            "cum_pos": "16"
+          },
+          {
+            "pos": 16,
+            "team": "Albany Road Run Club",
+            "pts": 79,
+            "cum_pts": 623,
+            "cum_pos": "21"
+          },
+          {
+            "pos": 17,
+            "team": "Ogmore Phoenix Runners",
+            "pts": 77,
+            "cum_pts": 329,
+            "cum_pos": "23"
+          },
+          {
+            "pos": 18,
+            "team": "Rhondda Valley Runners",
+            "pts": 74,
+            "cum_pts": 1081,
+            "cum_pos": "12"
+          },
+          {
+            "pos": 19,
+            "team": "Forest of Dean Athletic Club",
+            "pts": 56,
+            "cum_pts": 707,
+            "cum_pos": "19"
+          },
+          {
+            "pos": 20,
+            "team": "Pegasus Running Club Cardiff",
+            "pts": 38,
+            "cum_pts": 245,
+            "cum_pos": "25"
+          }
+        ]
+      },
+      {
+        "division": "Senior Women Reserve Division",
+        "gender": "F",
+        "standings": [
+          {
+            "pos": 1,
+            "team": "Bristol and West Athletic Club     'B'",
+            "pts": 1173,
+            "cum_pts": 3939,
+            "cum_pos": "2"
+          },
+          {
+            "pos": 2,
+            "team": "Bristol and West Athletic Club     'C'",
+            "pts": 1051,
+            "cum_pts": 2229,
+            "cum_pos": "7"
+          },
+          {
+            "pos": 3,
+            "team": "Les Croupiers Running Club     'B'",
+            "pts": 916,
+            "cum_pts": 4053,
+            "cum_pos": "1"
+          },
+          {
+            "pos": 4,
+            "team": "Westbury Harriers     'B'",
+            "pts": 821,
+            "cum_pts": 3098,
+            "cum_pos": "3"
+          },
+          {
+            "pos": 5,
+            "team": "Bristol and West Athletic Club     'D'",
+            "pts": 778,
+            "cum_pts": 778,
+            "cum_pos": "23"
+          },
+          {
+            "pos": 6,
+            "team": "Parc Bryn Bach Running Club     'B'",
+            "pts": 715,
+            "cum_pts": 2421,
+            "cum_pos": "5"
+          },
+          {
+            "pos": 7,
+            "team": "Westbury Harriers     'C'",
+            "pts": 628,
+            "cum_pts": 2049,
+            "cum_pos": "8"
+          },
+          {
+            "pos": 8,
+            "team": "Les Croupiers Running Club     'C'",
+            "pts": 595,
+            "cum_pts": 2968,
+            "cum_pos": "4"
+          },
+          {
+            "pos": 9,
+            "team": "Chepstow Harriers     'B'",
+            "pts": 507,
+            "cum_pts": 1762,
+            "cum_pos": "10"
+          },
+          {
+            "pos": 10,
+            "team": "Clevedon AC     'B'",
+            "pts": 426,
+            "cum_pts": 1276,
+            "cum_pos": "13"
+          },
+          {
+            "pos": 11,
+            "team": "Les Croupiers Running Club     'D'",
+            "pts": 419,
+            "cum_pts": 2234,
+            "cum_pos": "6"
+          },
+          {
+            "pos": 12,
+            "team": "Westbury Harriers     'D'",
+            "pts": 401,
+            "cum_pts": 1168,
+            "cum_pos": "15"
+          },
+          {
+            "pos": 13,
+            "team": "Wells City Harriers     'B'",
+            "pts": 306,
+            "cum_pts": 480,
+            "cum_pos": "29"
+          },
+          {
+            "pos": 14,
+            "team": "Cardiff University AC     'B'",
+            "pts": 305,
+            "cum_pts": 1768,
+            "cum_pos": "9"
+          },
+          {
+            "pos": 15,
+            "team": "Chepstow Harriers     'C'",
+            "pts": 265,
+            "cum_pts": 389,
+            "cum_pos": "32"
+          },
+          {
+            "pos": 16,
+            "team": "Brecon Athletic Club     'B'",
+            "pts": 236,
+            "cum_pts": 1171,
+            "cum_pos": "14"
+          },
+          {
+            "pos": 17,
+            "team": "Westbury Harriers     'E'",
+            "pts": 216,
+            "cum_pts": 575,
+            "cum_pos": "27"
+          },
+          {
+            "pos": 18,
+            "team": "Bristol and West Athletic Club     'E'",
+            "pts": 206,
+            "cum_pts": 206,
+            "cum_pos": "37"
+          },
+          {
+            "pos": 19,
+            "team": "Les Croupiers Running Club     'E'",
+            "pts": 194,
+            "cum_pts": 1668,
+            "cum_pos": "11"
+          },
+          {
+            "pos": 20,
+            "team": "Bridgend Athletic Club     'B'",
+            "pts": 187,
+            "cum_pts": 868,
+            "cum_pos": "20"
+          },
+          {
+            "pos": 21,
+            "team": "Aberdare Valley A.A.C     'B'",
+            "pts": 167,
+            "cum_pts": 565,
+            "cum_pos": "28"
+          },
+          {
+            "pos": 22,
+            "team": "Bristol University     'B'",
+            "pts": 163,
+            "cum_pts": 163,
+            "cum_pos": "39"
+          },
+          {
+            "pos": 23,
+            "team": "Lliswerry Runners     'B'",
+            "pts": 151,
+            "cum_pts": 1288,
+            "cum_pos": "12"
+          },
+          {
+            "pos": 24,
+            "team": "North Somerset     'B'",
+            "pts": 147,
+            "cum_pts": 869,
+            "cum_pos": "19"
+          },
+          {
+            "pos": 25,
+            "team": "CDF Runners     'B'",
+            "pts": 54,
+            "cum_pts": 882,
+            "cum_pos": "18"
+          },
+          {
+            "pos": 25,
+            "team": "Westbury Harriers     'F'",
+            "pts": 54,
+            "cum_pts": 54,
+            "cum_pos": "45"
+          },
+          {
+            "pos": 27,
+            "team": "Aberdare Valley A.A.C     'C'",
+            "pts": 7,
+            "cum_pts": 15,
+            "cum_pos": "53"
+          },
+          {
+            "pos": 27,
+            "team": "Chepstow Harriers     'D'",
+            "pts": 7,
+            "cum_pts": 7,
+            "cum_pos": "55="
+          }
+        ]
+      }
+    ]
   }
 ]
