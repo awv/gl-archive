@@ -126,5 +126,29 @@
     "effective_season": "2022/2023",
     "note": "Formerly competed as Emma Price-Stevens",
     "confirmed": true
+  },
+  "Mary Bowen-Rees": {
+    "primary_name": "Mary Anthony",
+    "maiden_name": "Mary Bowen-Rees",
+    "club": "Taf Running & Orienteering Teams",
+    "effective_season": "2017/2018",
+    "note": "Formerly competed as Mary Bowen-Rees",
+    "confirmed": true
+  },
+  "Lindy Eynon": {
+    "primary_name": "Lindy Geyer",
+    "maiden_name": "Lindy Eynon",
+    "club": "Taf Running & Orienteering Teams",
+    "effective_season": "2023/2024",
+    "note": "Formerly competed as Lindy Eynon",
+    "confirmed": true
+  },
+  "Melissa Watson": {
+    "primary_name": "Mel Holliday",
+    "maiden_name": "Melissa Watson",
+    "club": "Taf Running & Orienteering Teams",
+    "effective_season": "2023/2024",
+    "note": "Formerly competed as Melissa Watson",
+    "confirmed": true
   }
 }
